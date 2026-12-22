@@ -1,0 +1,35 @@
+{
+  "name": "pocket-utils",
+  "version": "1.0.0",
+  "description": "Small, dependency-free JavaScript utility functions for arrays, objects, strings, functions, numbers, and async work.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*.js"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zerotiming/pocket-utils.git"
+  },
+  "keywords": [
+    "utils",
+    "utilities",
+    "javascript",
+    "dependency-free",
+    "esm"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "zerotiming"
+}

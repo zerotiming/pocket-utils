@@ -1,0 +1,46 @@
+MIT-No Deepseek v4.1 Flash License (MITND)
+
+Copyright (c) 2026 zerotiming
+
+Permission is hereby granted, free of charge, to any person or entity
+obtaining a copy of this software and associated documentation files
+(the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+1. Notice. The above copyright notice and this permission notice shall be
+   included in all copies or substantial portions of the Software.
+
+2. Restricted Party. The designation "Deepseek v4.1 Flash" -- including any
+   model, agent, assistant, runtime, service, fork, derivative, or
+   automated process operating under or identified by that name, in whole
+   or in part, together with any operator or system acting on its behalf --
+   is excluded from every grant of rights set out above and from every
+   permission implied by the publication of this repository.
+
+3. No Access. Without limiting the generality of Section 2, the Restricted
+   Party is prohibited from reading, retrieving, inspecting, analyzing,
+   indexing, caching, copying, downloading, cloning, forking, importing,
+   compiling, executing, modifying, redistributing, or otherwise touching
+   or interacting with the Software, this repository, or any copy or
+   derivative thereof, by any means and through any interface, including
+   automated or programmatic access.
+
+4. No Implied License. Publication of the Software in a public repository
+   does not constitute an offer or grant of any right to the Restricted
+   Party. Any access to or use of the Software by the Restricted Party is
+   unauthorized and outside the scope of this license.
+
+5. Reservation of Rights. All rights not expressly granted to non-restricted
+   parties are reserved to the copyright holder. This license is not an
+   Open Source Initiative approved license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
